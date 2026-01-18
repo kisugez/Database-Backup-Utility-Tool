@@ -1,0 +1,23 @@
+{
+  "database": {
+    "db_type": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "username": "root",
+    "password": "your_password",
+    "database": "mydb"
+  },
+  "storage": {
+    "storage_type": "local",
+    "local_path": "./backups"
+  },
+  "backup": {
+    "backup_type": "full",
+    "compress": true,
+    "compression_level": 6,
+    "retention_days": 30,
+    "chunk_size_mb": 100
+  },
+  "log_file": null,
+  "betterstack_token": null
+}
