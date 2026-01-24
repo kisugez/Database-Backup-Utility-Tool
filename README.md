@@ -2,6 +2,12 @@
 
 A comprehensive CLI tool for database backup and restore operations supporting MySQL, PostgreSQL, and MongoDB with multiple storage backends.
 
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![CLI](https://img.shields.io/badge/CLI-Tool-green)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supported-336791?logo=postgresql)
+![MySQL](https://img.shields.io/badge/MySQL-Supported-4479A1?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Supported-47A248?logo=mongodb&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 ## Features
 
 - 🗄️ **Multiple Database Support**: MySQL, PostgreSQL, and MongoDB
