@@ -1,6 +1,6 @@
 # Database-backup-utility
 
-### A CLI tool for automated database backup and restore across MySQL, PostgreSQL, and MongoDB — with local and cloud storage backends.
+ A CLI tool for automated database backup and restore across MySQL, PostgreSQL, and MongoDB — with local and cloud storage backends.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-supported-4479A1?style=flat-square&logo=mysql&logoColor=white)
